@@ -34,7 +34,7 @@ while True:
             lm = hand.landmark
             tp = (int(lm[TH].x*w), int(lm[TH].y*h)); ip = (int(lm[IX].x*w), int(lm[IX].y*h))
             cv2.circle(img, tp, 10, (255,9,9), cv2.FILLED); cv2.circle(img, ip, 10, (255, 0 ,0), cv2.FILLED)
-            cv2.line(img, tp, ip (0, 255, 0), 3)
+            cv2.line(img, tp, ip, (0, 255, 0), 3)
             dist = float(np.hypot(ip[0]-tp[0], ip[1]-tp[1]))
             if label == 'Left': # real Right hand -> volume (frame is flipped)
                 v = np.interp(dist, [30, 300], [minv, maxv])
